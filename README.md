@@ -1,3 +1,4 @@
+
 # ¿Qué tanto nos conocemos?
 
 Marcador en vivo para un juego de parejas. Dos celulares lo manejan y una pantalla grande lo muestra al público. Construido conversando con Claude, dentro de un artefacto.
@@ -50,7 +51,7 @@ No salió a la primera, y esa es la parte que más cuenta. Tuve que decidir qué
 | [PRUEBAS.md](PRUEBAS.md) | Escenarios que se probaron, incluida la simulación de dispositivos |
 | [PROMPT.md](PROMPT.md) | Texto para pasárselo a Claude y reconstruirlo |
 | [referencia/tablero.html](referencia/tablero.html) | El código completo, con nombres de ejemplo genéricos |
-| [video/demo.mp4](video/demo.mp4) | Video de demostración completo |
+| [video/demo.mp4]([video/demo.mp4](https://github.com/user-attachments/assets/6d20d1ad-5e37-4300-a999-bcddf7c5428c)) | Video de demostración completo |
 | [video/demo.gif](video/demo.gif) | Resumen de 15 segundos del recorrido del juego |
 
 ## Cómo reconstruirlo con tu propio Claude
