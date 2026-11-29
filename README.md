@@ -4,6 +4,8 @@ Marcador en vivo para un juego de parejas. Dos celulares lo manejan y una pantal
 
 > Casa Sobre la Roca · La casa de Dios, la puerta del cielo
 
+![Demostración: desempate y podio](video/demo.gif)
+
 ## La necesidad
 
 En mi iglesia hicimos una actividad para parejas: se sientan de espaldas, cada uno escribe en un tablero lo que cree que su pareja respondería, y si coinciden, suman un punto.
@@ -16,7 +18,7 @@ Entonces me pregunté si Claude podía hacerlo todo dentro de un artefacto. Y s�
 
 ## Video
 
-[video/demo.mp4](video/demo.mp4): una simulación de unos 55 segundos con parejas ficticias, el celular del moderador y la pantalla grande en vivo.
+[Ver el video completo](video/demo.mp4): una simulación de unos 55 segundos con parejas ficticias, el celular del moderador y la pantalla grande en vivo.
 
 ## Qué hace
 
@@ -48,7 +50,8 @@ No salió a la primera, y esa es la parte que más cuenta. Tuve que decidir qué
 | [PRUEBAS.md](PRUEBAS.md) | Escenarios que se probaron, incluida la simulación de dispositivos |
 | [PROMPT.md](PROMPT.md) | Texto para pasárselo a Claude y reconstruirlo |
 | [referencia/tablero.html](referencia/tablero.html) | El código completo, con nombres de ejemplo genéricos |
-| [video/demo.mp4](video/demo.mp4) | Video de demostración |
+| [video/demo.mp4](video/demo.mp4) | Video de demostración completo |
+| [video/demo.gif](video/demo.gif) | Fragmento corto del desempate y el podio |
 
 ## Cómo reconstruirlo con tu propio Claude
 
