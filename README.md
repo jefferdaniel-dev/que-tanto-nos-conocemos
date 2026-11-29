@@ -19,9 +19,7 @@ Entonces me pregunté si Claude podía hacerlo todo dentro de un artefacto. Y s�
 
 ## Video
 
-Una simulación de unos 55 segundos con parejas ficticias, el celular del moderador y la pantalla grande en vivo.
-
-https://github.com/user-attachments/assets/6d20d1ad-5e37-4300-a999-bcddf7c5428c
+Una simulación de unos 55 segundos con parejas ficticias, el celular del moderador y la pantalla grande en vivo. Se ve en [VIDEO.md](VIDEO.md).
 
 ## Qué hace
 
@@ -53,7 +51,7 @@ No salió a la primera, y esa es la parte que más cuenta. Tuve que decidir qué
 | [PRUEBAS.md](PRUEBAS.md) | Escenarios que se probaron, incluida la simulación de dispositivos |
 | [PROMPT.md](PROMPT.md) | Texto para pasárselo a Claude y reconstruirlo |
 | [referencia/tablero.html](referencia/tablero.html) | El código completo, con nombres de ejemplo genéricos |
-| [Video completo](https://github.com/user-attachments/assets/6d20d1ad-5e37-4300-a999-bcddf7c5428c) | Video de demostración completo |
+| [VIDEO.md](VIDEO.md) | Página con el video de demostración completo |
 | [video/demo.gif](video/demo.gif) | Resumen de 15 segundos del recorrido del juego |
 
 ## Cómo reconstruirlo con tu propio Claude
